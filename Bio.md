@@ -1,5 +1,9 @@
 # Emily Vivian
 
+## Contact
+* Email
+* Phone
+
 ## My Bio
 
 Self description, major, why this major
