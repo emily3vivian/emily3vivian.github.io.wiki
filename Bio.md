@@ -1,0 +1,14 @@
+# Emily Vivian
+
+## My Bio
+
+Self description, major, why this major
+
+## Education
+1. HS
+2. College
+
+## Work Experience
+* Experience A
+* Experience B
+* Experience C
