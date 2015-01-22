@@ -6,11 +6,15 @@
 
 ## My Bio
 
-Self description, major, why this major
+Self description, major, why this major, professional objectives
 
 ## Education
 1. HS
 2. College
+
+## Volunteer/Activities
+
+## Skills
 
 ## Work Experience
 * Experience A
